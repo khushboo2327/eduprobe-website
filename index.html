@@ -1,0 +1,2149 @@
+<?php
+// ============================================================
+//  🚀 EduProbe India – Ultra Advanced SEO Configuration
+//  "Padhai bhi, ranking bhi!" – Google ko bhi acha lagega 😄
+//  Version: 3.0 | Last Updated: 2025
+// ============================================================
+
+// ─────────────────────────────────────────────
+// 🌐 SITE IDENTITY
+// ─────────────────────────────────────────────
+$siteName        = "EduProbe India";
+$siteURL         = "https://www.eduprobe.in";
+$siteLogo        = "https://www.eduprobe.in/assets/images/eduprobe-logo.png";
+$siteLanguage    = "hi-IN, en-IN";
+$siteCountry     = "IN";
+$siteNiche       = "EdTech | Career Counseling | Online Exams";
+
+// ─────────────────────────────────────────────
+// 📞 CONTACT DETAILS
+// ─────────────────────────────────────────────
+$phoneNumber1    = "+917895693567";
+$phoneNumber2    = "+917668752915";
+$emailAddress    = "info@eduprobe.in";
+$whatsappNumber  = "917895693567";
+$whatsappLink    = "https://wa.me/917895693567";
+
+// ─────────────────────────────────────────────
+// 🏆 PAGE SEO – TITLE & DESCRIPTION
+// ─────────────────────────────────────────────
+$pageTitle = "EduProbe – Class 6 to 12 MCQ Tests, Funny Smart Notes & Career Guidance | Best Study Website India";
+
+$pageDescription = "EduProbe is India's #1 platform for Class 6 to 12 students! Get CBSE MCQ online tests, funny easy-to-remember notes, smart study material, DMIT test, and expert career counseling. Padhai ko fun banao aur score karo top!";
+
+// ─────────────────────────────────────────────
+// 🔑 KEYWORDS – Short, Long-tail & LSI (Semantic SEO)
+// ─────────────────────────────────────────────
+$primaryKeywords = [
+    "class 6 to 12 MCQ online test",
+    "CBSE MCQ practice questions",
+    "online exam for school students India",
+    "free MCQ test class 10 12",
+    "smart notes class 6 to 12",
+];
+
+$longTailKeywords = [
+    "best website for class 10 MCQ practice free",
+    "funny notes for class 9 10 science hindi",
+    "CBSE chapter wise MCQ questions with answers",
+    "online test series for class 6 7 8 9 10 11 12",
+    "career guidance after class 10 India",
+    "DMIT test for students career selection India",
+    "best study material for class 12 board exam",
+    "how to score good marks in CBSE board exam",
+    "free online MCQ exam portal India students",
+    "career counseling for class 10 pass students",
+    "notes for class 8 science funny easy remember",
+    "study material download class 9 10 free India",
+];
+
+$lsiKeywords = [
+    "edutech platform India",
+    "student learning app",
+    "school exam preparation",
+    "CBSE board exam tips",
+    "multiple choice questions practice",
+    "digital education India",
+    "smart study techniques students",
+    "DMIT fingerprint test career",
+    "career aptitude test students",
+    "online school test platform",
+];
+
+// Full keyword meta string
+$pageKeywords = implode(", ", array_merge($primaryKeywords, $longTailKeywords, $lsiKeywords));
+
+// ─────────────────────────────────────────────
+// 📱 OPEN GRAPH – Facebook / WhatsApp Share
+// ─────────────────────────────────────────────
+$ogTitle       = "EduProbe – Padhai + Fun + Top Rank | Class 6-12 MCQ Tests & Career Guidance India";
+$ogDescription = "India ka sabse trusted student platform! CBSE MCQ tests, funny smart notes, career counseling aur DMIT analysis – sab ek jagah. Ab padhai boring nahi hogi! 🎯";
+$ogImage       = "https://www.eduprobe.in/assets/images/og-banner.jpg"; // 1200x630px recommended
+$ogType        = "website";
+$ogLocale      = "en_IN";
+
+// ─────────────────────────────────────────────
+// 🐦 TWITTER CARD
+// ─────────────────────────────────────────────
+$twitterCard        = "summary_large_image";
+$twitterSite        = "@EduProbeIndia";  // update if you have Twitter handle
+$twitterTitle       = "EduProbe – Class 6-12 MCQ Tests, Smart Notes & Career Guidance 🚀";
+$twitterDescription = "CBSE MCQ practice, funny notes, DMIT test, career counseling – India's #1 student platform. Sikhna + Hasna = EduProbe! 😄";
+$twitterImage       = "https://www.eduprobe.in/assets/images/twitter-banner.jpg";
+
+// ─────────────────────────────────────────────
+// 🤖 ROBOTS & CRAWL CONTROL
+// ─────────────────────────────────────────────
+$robotsMeta     = "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1";
+$canonicalURL   = "https://www.eduprobe.in/"; // Change per page
+
+// ─────────────────────────────────────────────
+// 📊 SCHEMA MARKUP – JSON-LD (Structured Data)
+// Google loves this! Rich Results milenge! 🎉
+// ─────────────────────────────────────────────
+
+// 1️⃣ Organization Schema
+$schemaOrganization = [
+    "@context"    => "https://schema.org",
+    "@type"       => "EducationalOrganization",
+    "name"        => "EduProbe India",
+    "url"         => "https://www.eduprobe.in",
+    "logo"        => "https://www.eduprobe.in/assets/images/eduprobe-logo.png",
+    "description" => "EduProbe is India's trusted online platform for Class 6 to 12 MCQ tests, smart funny notes, CBSE study material, career guidance and DMIT analysis.",
+    "telephone"   => ["+917895693567", "+917668752915"],
+    "email"       => "info@eduprobe.in",
+    "address"     => [
+        "@type"           => "PostalAddress",
+        "addressCountry"  => "IN",
+    ],
+    "sameAs" => [
+        "https://www.facebook.com/EduProbeIndia",
+        "https://www.instagram.com/EduProbeIndia",
+        "https://www.youtube.com/@EduProbeIndia",
+    ],
+    "contactPoint" => [
+        "@type"             => "ContactPoint",
+        "telephone"         => "+917895693567",
+        "contactType"       => "customer support",
+        "areaServed"        => "IN",
+        "availableLanguage" => ["Hindi", "English"],
+    ],
+];
+
+// 2️⃣ Website Schema (Sitelinks Searchbox)
+$schemaWebsite = [
+    "@context"        => "https://schema.org",
+    "@type"           => "WebSite",
+    "name"            => "EduProbe India",
+    "url"             => "https://www.eduprobe.in",
+    "potentialAction" => [
+        "@type"       => "SearchAction",
+        "target"      => "https://www.eduprobe.in/search?q={search_term_string}",
+        "query-input" => "required name=search_term_string",
+    ],
+];
+
+// 3️⃣ FAQ Schema (Boost CTR from Google!)
+$schemaFAQ = [
+    "@context"   => "https://schema.org",
+    "@type"      => "FAQPage",
+    "mainEntity" => [
+        [
+            "@type"          => "Question",
+            "name"           => "EduProbe par kaunsi classes ke MCQ tests milte hain?",
+            "acceptedAnswer" => [
+                "@type" => "Answer",
+                "text"  => "EduProbe par Class 6 se Class 12 tak ke sabhi subjects ke CBSE MCQ online tests milte hain – Science, Maths, Social Science, English, Hindi aur bahut kuch!",
+            ],
+        ],
+        [
+            "@type"          => "Question",
+            "name"           => "Kya EduProbe ke notes funny aur easy hain?",
+            "acceptedAnswer" => [
+                "@type" => "Answer",
+                "text"  => "Bilkul! EduProbe ke notes funny, creative aur super easy hain – aise ki padho ek baar, yaad rahe saalon tak! Boring notes ko bol do alvida! 😄",
+            ],
+        ],
+        [
+            "@type"          => "Question",
+            "name"           => "DMIT test kya hota hai aur EduProbe par kaise milega?",
+            "acceptedAnswer" => [
+                "@type" => "Answer",
+                "text"  => "DMIT (Dermatoglyphics Multiple Intelligence Test) ek fingerprint-based career analysis test hai jo batata hai ki aapka bachcha kisme best hai. EduProbe par expert guidance ke saath DMIT available hai.",
+            ],
+        ],
+        [
+            "@type"          => "Question",
+            "name"           => "Career guidance ke liye EduProbe se kaise contact karein?",
+            "acceptedAnswer" => [
+                "@type" => "Answer",
+                "text"  => "Aap EduProbe se +917895693567 ya +917668752915 par call kar sakte hain, ya WhatsApp karein. Email: info@eduprobe.in",
+            ],
+        ],
+        [
+            "@type"          => "Question",
+            "name"           => "Class 10 ke baad konsa career choose karein?",
+            "acceptedAnswer" => [
+                "@type" => "Answer",
+                "text"  => "EduProbe ke expert career counselors aapko DMIT test aur aptitude analysis ke basis par class 10 ke baad best career stream (Science/Commerce/Arts) suggest karte hain.",
+            ],
+        ],
+    ],
+];
+
+// 4️⃣ BreadcrumbList Schema
+$schemaBreadcrumb = [
+    "@context"        => "https://schema.org",
+    "@type"           => "BreadcrumbList",
+    "itemListElement" => [
+        [
+            "@type"    => "ListItem",
+            "position" => 1,
+            "name"     => "Home",
+            "item"     => "https://www.eduprobe.in",
+        ],
+        [
+            "@type"    => "ListItem",
+            "position" => 2,
+            "name"     => "MCQ Tests",
+            "item"     => "https://www.eduprobe.in/mcq-tests",
+        ],
+        [
+            "@type"    => "ListItem",
+            "position" => 3,
+            "name"     => "Smart Notes",
+            "item"     => "https://www.eduprobe.in/notes",
+        ],
+        [
+            "@type"    => "ListItem",
+            "position" => 4,
+            "name"     => "Career Guidance",
+            "item"     => "https://www.eduprobe.in/career-guidance",
+        ],
+        [
+            "@type"    => "ListItem",
+            "position" => 5,
+            "name"     => "DMIT Test",
+            "item"     => "https://www.eduprobe.in/dmit-test",
+        ],
+    ],
+];
+
+// 5️⃣ Course Schema (for MCQ Tests / Notes)
+$schemaCourse = [
+    "@context"    => "https://schema.org",
+    "@type"       => "Course",
+    "name"        => "Class 6 to 12 MCQ Online Test Series – CBSE",
+    "description" => "Comprehensive MCQ-based online test series for Class 6 to 12 students covering all CBSE subjects with smart funny notes and detailed solutions.",
+    "provider"    => [
+        "@type" => "Organization",
+        "name"  => "EduProbe India",
+        "url"   => "https://www.eduprobe.in",
+    ],
+    "educationalLevel" => "Class 6 to Class 12",
+    "hasCourseInstance" => [
+        "@type"          => "CourseInstance",
+        "courseMode"     => "online",
+        "inLanguage"     => ["hi", "en"],
+        "offers"         => [
+            "@type"         => "Offer",
+            "priceCurrency" => "INR",
+            "price"         => "0",
+            "availability"  => "https://schema.org/InStock",
+        ],
+    ],
+];
+
+// ─────────────────────────────────────────────
+// 🛠️ HELPER FUNCTION – Output All Meta Tags
+// Ek function se sab kaam ho jaayega! 💪
+// ─────────────────────────────────────────────
+function outputSEOHead(
+    $pageTitle, $pageDescription, $pageKeywords, $canonicalURL,
+    $robotsMeta, $ogTitle, $ogDescription, $ogImage, $ogType, $ogLocale,
+    $twitterCard, $twitterSite, $twitterTitle, $twitterDescription, $twitterImage,
+    $siteURL, $siteName,
+    $schemaOrganization, $schemaWebsite, $schemaFAQ, $schemaBreadcrumb, $schemaCourse
+) { ?>
+
+    <!-- ════════════════════════════════════════
+         🔍 BASIC SEO META TAGS
+    ════════════════════════════════════════ -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo htmlspecialchars($pageTitle); ?></title>
+    <meta name="description" content="<?php echo htmlspecialchars($pageDescription); ?>">
+    <meta name="keywords" content="<?php echo htmlspecialchars($pageKeywords); ?>">
+    <meta name="robots" content="<?php echo $robotsMeta; ?>">
+    <meta name="author" content="EduProbe India">
+    <meta name="publisher" content="EduProbe India">
+    <meta name="copyright" content="EduProbe India 2025">
+    <meta name="language" content="Hindi, English">
+    <meta name="revisit-after" content="3 days">
+    <meta name="rating" content="general">
+    <meta name="category" content="Education, EdTech, Career Guidance">
+    <meta name="target" content="students, parents, teachers">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <link rel="canonical" href="<?php echo htmlspecialchars($canonicalURL); ?>">
+
+    <!-- ════════════════════════════════════════
+         📌 GEO / LOCAL SEO
+    ════════════════════════════════════════ -->
+    <meta name="geo.region" content="IN">
+    <meta name="geo.country" content="India">
+    <meta name="ICBM" content="20.5937, 78.9629">
+    <meta name="DC.language" content="en, hi">
+
+    <!-- ════════════════════════════════════════
+         📘 OPEN GRAPH (Facebook / WhatsApp)
+    ════════════════════════════════════════ -->
+    <meta property="og:type" content="<?php echo $ogType; ?>">
+    <meta property="og:locale" content="<?php echo $ogLocale; ?>">
+    <meta property="og:site_name" content="<?php echo htmlspecialchars($siteName); ?>">
+    <meta property="og:url" content="<?php echo htmlspecialchars($canonicalURL); ?>">
+    <meta property="og:title" content="<?php echo htmlspecialchars($ogTitle); ?>">
+    <meta property="og:description" content="<?php echo htmlspecialchars($ogDescription); ?>">
+    <meta property="og:image" content="<?php echo htmlspecialchars($ogImage); ?>">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="EduProbe India – Class 6-12 MCQ Tests & Smart Notes">
+
+    <!-- ════════════════════════════════════════
+         🐦 TWITTER CARD
+    ════════════════════════════════════════ -->
+    <meta name="twitter:card" content="<?php echo $twitterCard; ?>">
+    <meta name="twitter:site" content="<?php echo $twitterSite; ?>">
+    <meta name="twitter:title" content="<?php echo htmlspecialchars($twitterTitle); ?>">
+    <meta name="twitter:description" content="<?php echo htmlspecialchars($twitterDescription); ?>">
+    <meta name="twitter:image" content="<?php echo htmlspecialchars($twitterImage); ?>">
+
+    <!-- ════════════════════════════════════════
+         🔗 ALTERNATE & HREFLANG (Multilingual)
+    ════════════════════════════════════════ -->
+    <link rel="alternate" hreflang="en-IN" href="<?php echo $siteURL; ?>/en/">
+    <link rel="alternate" hreflang="hi-IN" href="<?php echo $siteURL; ?>/hi/">
+    <link rel="alternate" hreflang="x-default" href="<?php echo $siteURL; ?>">
+
+    <!-- ════════════════════════════════════════
+         ⚡ PERFORMANCE HINTS (Core Web Vitals)
+    ════════════════════════════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdn.eduprobe.in" crossorigin>
+    <link rel="dns-prefetch" href="//www.google-analytics.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+
+    <!-- ════════════════════════════════════════
+         🖼️ FAVICON
+    ════════════════════════════════════════ -->
+    <link rel="icon" type="image/png" href="<?php echo $siteURL; ?>/favicon.png">
+    <link rel="apple-touch-icon" href="<?php echo $siteURL; ?>/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#1E40AF">
+
+    <!-- ════════════════════════════════════════
+         📊 STRUCTURED DATA – JSON-LD SCHEMAS
+         (Google Rich Results ke liye zaruri!)
+    ════════════════════════════════════════ -->
+
+    <!-- Organization Schema -->
+    <script type="application/ld+json">
+    <?php echo json_encode($schemaOrganization, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES); ?>
+    </script>
+
+    <!-- Website Schema (Sitelinks Searchbox) -->
+    <script type="application/ld+json">
+    <?php echo json_encode($schemaWebsite, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES); ?>
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    <?php echo json_encode($schemaFAQ, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES); ?>
+    </script>
+
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    <?php echo json_encode($schemaBreadcrumb, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES); ?>
+    </script>
+
+    <!-- Course Schema -->
+    <script type="application/ld+json">
+    <?php echo json_encode($schemaCourse, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES); ?>
+    </script>
+
+<?php }
+
+// ─────────────────────────────────────────────
+// 📄 PAGE-WISE SEO CONFIGS
+// Alag-alag pages ke liye alag SEO dena padta hai!
+// ─────────────────────────────────────────────
+$pageSEOConfigs = [
+
+    "home" => [
+        "title"       => "EduProbe – Class 6-12 MCQ Tests, Funny Notes & Career Guidance | #1 India",
+        "description" => "India ka #1 student platform! CBSE MCQ online tests, funny easy notes, DMIT test & career counseling for Class 6 to 12. Padhai fun ho jaaye! 🎯",
+        "canonical"   => "https://www.eduprobe.in/",
+    ],
+
+    "mcq-tests" => [
+        "title"       => "Free MCQ Online Tests Class 6 to 12 CBSE | Chapter-wise Practice – EduProbe",
+        "description" => "Class 6 se 12 tak ke CBSE chapter-wise MCQ online tests ekdum free! Science, Maths, SST, English – har subject ka test yahan milega. Start karo abhi! 🧠",
+        "canonical"   => "https://www.eduprobe.in/mcq-tests/",
+    ],
+
+    "notes" => [
+        "title"       => "Funny Smart Notes Class 6 to 12 | Easy-to-Remember Study Material – EduProbe",
+        "description" => "Bore ho gaye boring notes se? EduProbe ke funny creative notes ek baar padho – yaad poori zindagi rahega! Class 6-12 ke sabhi subjects ke notes available. 😂📚",
+        "canonical"   => "https://www.eduprobe.in/notes/",
+    ],
+
+    "career-guidance" => [
+        "title"       => "Career Guidance for Students After Class 10 & 12 | Expert Counseling – EduProbe",
+        "description" => "Class 10 ya 12 ke baad konsa career choose karein? EduProbe ke expert career counselors se paiye personalized guidance. DMIT test se apni true potential jaanein! 🚀",
+        "canonical"   => "https://www.eduprobe.in/career-guidance/",
+    ],
+
+    "dmit-test" => [
+        "title"       => "DMIT Test India – Fingerprint Career Analysis for Students | EduProbe",
+        "description" => "DMIT (Dermatoglyphics Multiple Intelligence Test) se jaanein aapka bachcha kis field mein shine karega! India mein best DMIT test service sirf EduProbe par. 🔬",
+        "canonical"   => "https://www.eduprobe.in/dmit-test/",
+    ],
+];
+
+// ─────────────────────────────────────────────
+// 🗺️ SITEMAP HELPER – Important URLs
+// ─────────────────────────────────────────────
+$sitemapURLs = [
+    ["url" => "https://www.eduprobe.in/",                  "priority" => "1.0", "changefreq" => "daily"],
+    ["url" => "https://www.eduprobe.in/quiz.php/",        "priority" => "0.9", "changefreq" => "daily"],
+    ["url" => "https://www.eduprobe.in/notes.php/",            "priority" => "0.9", "changefreq" => "weekly"],
+    ["url" => "https://www.eduprobe.in/blog.php/",  "priority" => "0.8", "changefreq" => "weekly"],
+    ["url" => "https://www.eduprobe.in/quiz.php/",        "priority" => "0.8", "changefreq" => "monthly"],
+    ["url" => "https://www.eduprobe.in/contact.php/",          "priority" => "0.6", "changefreq" => "monthly"],
+];
+
+// ─────────────────────────────────────────────
+// 🏁 USAGE IN <head> TAG:
+//
+// <?php outputSEOHead(
+//     $pageTitle, $pageDescription, $pageKeywords, $canonicalURL,
+//     $robotsMeta, $ogTitle, $ogDescription, $ogImage, $ogType, $ogLocale,
+//     $twitterCard, $twitterSite, $twitterTitle, $twitterDescription, $twitterImage,
+//     $siteURL, $siteName,
+//     $schemaOrganization, $schemaWebsite, $schemaFAQ, $schemaBreadcrumb, $schemaCourse
+// ); ?>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo $pageTitle; ?></title>
+    <meta name="description" content="<?php echo $pageDescription; ?>">
+    <meta name="keywords" content="<?php echo $pageKeywords; ?>">
+    <meta name="author" content="EduProbe">
+    
+    <meta property="og:title" content="<?php echo $pageTitle; ?>">
+    <meta property="og:description" content="<?php echo $pageDescription; ?>">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.eduprobe.in/">
+    <meta property="og:image" content="https://www.eduprobe.in/logo/EduProbe.png">
+    
+    <link rel="icon" href="/logo/EduProbe.png" type="image/png">
+<link rel="apple-touch-icon" href="/logo/EduProbe.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* ========================================
+           MODERN CSS VARIABLES & RESET
+        ======================================== */
+        :root {
+            --primary-purple: #6366f1;
+            --primary-blue: #3b82f6;
+            --primary-dark: #4338ca;
+            --secondary-purple: #8b5cf6;
+            --accent-orange: #f97316;
+            --accent-orange-dark: #ea580c;
+            --accent-green: #10b981;
+            --accent-pink: #ec4899;
+            --text-dark: #0f172a;
+            --text-gray: #475569;
+            --text-light: #94a3b8;
+            --bg-white: #ffffff;
+            --bg-light: #f8fafc;
+            --bg-gray: #f1f5f9;
+            --border-gray: #e2e8f0;
+            --gradient-primary: linear-gradient(135deg, #6366f1 0%, #3b82f6 50%, #8b5cf6 100%);
+            --gradient-warm: linear-gradient(135deg, #f97316 0%, #ec4899 100%);
+            --gradient-success: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+            --gradient-dark: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.12);
+            --shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.15);
+            --shadow-glow: 0 0 30px rgba(99, 102, 241, 0.3);
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-fast: all 0.2s ease;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+        body { font-family: var(--font-body); line-height: 1.7; color: var(--text-dark); background-color: var(--bg-white); overflow-x: hidden; }
+        .container { max-width: 1320px; margin: 0 auto; padding: 0 24px; }
+        h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 700; line-height: 1.2; color: var(--text-dark); }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+        
+/* ========================================
+   FIXED HEADER & SECONDARY NAV
+======================================== */
+
+.header { 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    z-index: 1000; 
+    padding: 10px 0; 
+    transition: var(--transition);
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border-bottom: none;
+}
+
+.header.scrolled { 
+    background: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(20px); 
+    -webkit-backdrop-filter: blur(20px); 
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    padding: 8px 0;
+}
+
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.logo { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    font-size: 24px;
+    font-weight: 800; 
+    background: var(--gradient-primary); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    background-clip: text; 
+    font-family: var(--font-heading); 
+    z-index: 1001; 
+    flex-shrink: 0;
+}
+
+.logo-icon { 
+    background: var(--gradient-primary); 
+    color: white; 
+    width: 42px;
+    height: 42px; 
+    border-radius: 12px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 20px; 
+    box-shadow: var(--shadow-glow); 
+    animation: float 3s ease-in-out infinite; 
+}
+
+.nav-menu { 
+    display: flex; 
+    list-style: none; 
+    gap: 20px;
+    align-items: center; 
+}
+
+.nav-menu a.nav-link { 
+    color: #0f172a; 
+    font-weight: 600; 
+    font-size: 14px;
+    position: relative; 
+    padding: 6px 0;
+    transition: var(--transition-fast); 
+}
+
+.nav-menu a.nav-link::before { 
+    content: ''; 
+    position: absolute; 
+    bottom: 0; 
+    left: 50%; 
+    transform: translateX(-50%) scaleX(0); 
+    width: 100%; 
+    height: 3px; 
+    background: var(--gradient-primary); 
+    border-radius: 2px; 
+    transition: transform 0.3s ease; 
+}
+
+.nav-menu a.nav-link:hover::before, .nav-menu a.nav-link.active::before { 
+    transform: translateX(-50%) scaleX(1); 
+}
+
+.nav-menu a.nav-link:hover, .nav-menu a.nav-link.active { 
+    color: var(--primary-purple); 
+}
+
+/* ========================================
+   UPDATED BUTTON DESIGNS - FIXED SIZE
+======================================== */
+
+.header-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 42px;
+    padding: 0 20px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 13px;
+    color: white;
+    border: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    text-transform: capitalize;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    line-height: 1;
+}
+
+.header-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.header-btn i {
+    font-size: 14px;
+}
+
+.btn-terms {
+    background: linear-gradient(135deg, #56ab2f 0%, #a8e063 100%);
+}
+
+.btn-privacy {
+    background: linear-gradient(135deg, #f2994a 0%, #f2c94c 100%);
+}
+
+.btn-register {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    min-width: 130px;
+}
+
+/* Shimmer Effect for Sign In */
+.btn-register::before { 
+    content: ''; 
+    position: absolute; 
+    top: -50%; 
+    left: -50%; 
+    width: 200%; 
+    height: 200%; 
+    background: linear-gradient(
+        45deg, 
+        transparent 30%, 
+        rgba(255,255,255,0.3) 50%, 
+        transparent 70%
+    );
+    transform: rotate(45deg);
+    animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
+/* ========================================
+   RESPONSIVE - Mobile Toggle (Hamburger)
+======================================== */
+
+@media (max-width: 1100px) {
+    .nav-menu { gap: 10px; }
+    .header-btn { padding: 0 14px; font-size: 12px; height: 38px; }
+}
+
+@media (max-width: 992px) {
+    /* Main Menu ko Mobile par set karna */
+    .nav-menu { 
+        position: fixed;
+        top: 60px; /* Header ke theek niche se start hoga */
+        left: -100%; /* Default hide rahega */
+        width: 100%;
+        height: calc(100vh - 60px);
+        background: rgba(255, 255, 255, 0.98); /* Thoda blur effect ke sath white background */
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        padding: 40px 24px;
+        gap: 20px;
+        transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        overflow-y: auto;
+        z-index: 999; /* ⭐ Ye sabse zaroori hai taaki menu content ke upar aaye */
+    }
+    
+    /* Jab hamburger click ho, toh menu bahar aaye */
+    .nav-menu.active { left: 0; }
+    
+    /* Hamburger Icon ko dikhana */
+    .mobile-toggle { display: flex; }
+
+    /* Buttons ko mobile friendly banana */
+    .header-btn {
+        width: 100%;
+        max-width: 100%;
+        height: 48px;
+        font-size: 15px;
+        margin-top: 5px;
+        justify-content: center;
+    }
+}
+    
+    .nav-menu.active { left: 0; }
+    
+    /* Show Hamburger on Mobile */
+    /* Show Hamburger on Mobile */
+.mobile-toggle { 
+    display: flex; 
+    flex-direction: column; /* Isse line ek ke upar ek aayengi */
+    justify-content: center;
+    gap: 6px; /* Lines ke beech ka gap */
+}
+
+    .header-btn {
+        width: 100%;
+        max-width: 300px;
+        height: 48px;
+        font-size: 15px;
+        margin-top: 5px;
+    }
+}
+
+/* HAMBURGER MENU STYLES */
+.mobile-toggle { 
+    display: none; 
+    flex-direction: column; 
+    gap: 5px; 
+    cursor: pointer; 
+    padding: 8px; 
+    z-index: 1001; 
+}
+
+.mobile-toggle span { 
+    width: 28px; 
+    height: 3px; 
+    background: var(--text-dark); 
+    border-radius: 3px; 
+    transition: var(--transition); 
+}
+
+.mobile-toggle.active span:nth-child(1) { 
+    transform: rotate(45deg) translate(5px, 5px); 
+}
+
+.mobile-toggle.active span:nth-child(2) { 
+    opacity: 0; 
+}
+
+.mobile-toggle.active span:nth-child(3) { 
+    transform: rotate(-45deg) translate(7px, -6px); 
+}
+
+/* ========================================
+   SECONDARY NAV - Seamlessly Connected
+======================================== */
+.secondary-nav { 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    border: none;
+    padding: 0; 
+    position: sticky; 
+    top: 60px;
+    z-index: 998; 
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    margin-top: 60px;
+}
+
+.secondary-menu { 
+    display: flex; 
+    list-style: none; 
+    gap: 0; 
+    align-items: center; 
+    padding: 0; 
+    margin: 0; 
+    justify-content: center;
+}
+
+.secondary-menu-item { position: relative; }
+
+.menu-btn {
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    padding: 16px 30px;
+    color: rgba(255, 255, 255, 0.95);
+    font-weight: 700; 
+    font-size: 13px; 
+    text-transform: uppercase; 
+    letter-spacing: 0.8px; 
+    cursor: pointer; 
+    border: none;
+    background: transparent; 
+    font-family: var(--font-heading);
+    transition: all 0.3s ease;
+    position: relative;
+    line-height: 1;
+}
+
+.menu-btn::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 80%;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 2px;
+    transition: transform 0.3s ease;
+}
+
+.menu-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.menu-btn:hover::before {
+    transform: translateX(-50%) scaleX(1);
+}
+
+.secondary-menu-item.active .menu-btn {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+.secondary-menu-item.active .menu-btn::before {
+    transform: translateX(-50%) scaleX(1);
+}
+
+.menu-btn i { 
+    font-size: 10px; 
+    transition: transform 0.3s ease;
+    opacity: 0.9;
+}
+
+.secondary-menu-item.active .menu-btn i { 
+    transform: rotate(180deg); 
+}
+
+.secondary-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    min-width: 900px;
+    max-width: 1100px;
+    box-shadow: 0 15px 50px rgba(102, 126, 234, 0.25);
+    border: none;
+    border-radius: 0 0 20px 20px;
+    padding: 40px;
+    z-index: 1000;
+    margin-top: 0;
+    
+    display: none;
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.secondary-menu-item.active .secondary-dropdown {
+    display: block;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.dropdown-container { 
+    max-width: 100%; 
+    margin: 0 auto; 
+}
+
+.dropdown-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 35px; 
+}
+
+.dropdown-section { padding: 0; }
+
+.dropdown-section h5 { 
+    color: #667eea;
+    font-size: 14px; 
+    font-weight: 800; 
+    margin-bottom: 18px; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    font-family: var(--font-heading); 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dropdown-links { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+}
+
+.dropdown-links li { margin-bottom: 4px; }
+
+.dropdown-links a { 
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #64748b; 
+    font-size: 14px; 
+    padding: 10px 14px; 
+    border-radius: 10px; 
+    transition: all 0.2s ease; 
+    text-decoration: none; 
+    font-weight: 500;
+    position: relative;
+}
+
+.dropdown-links a::before {
+    content: '→';
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.2s ease;
+    color: #667eea;
+    font-weight: 700;
+}
+
+.dropdown-links a:hover::before {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.dropdown-links a:hover { 
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.08), rgba(118, 75, 162, 0.08));
+    color: #667eea;
+    padding-left: 18px;
+    font-weight: 600;
+}
+
+.dropdown-overlay { 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(4px);
+    z-index: 997; 
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.dropdown-overlay.active { 
+    display: block; 
+    opacity: 1;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+@media (max-width: 1200px) {
+    .secondary-dropdown { 
+        min-width: 750px;
+        left: 0;
+        transform: translateX(0);
+        border-radius: 0 0 15px 15px;
+    }
+    
+    .secondary-menu-item.active .secondary-dropdown {
+        transform: translateX(0) translateY(0);
+    }
+    
+    .dropdown-grid { 
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 30px; 
+    }
+}
+
+@media (max-width: 992px) {
+    .header { padding: 6px 0; }
+    
+    .navbar { padding: 3px 0; }
+    
+    .logo { font-size: 22px; }
+    
+    .logo-icon { width: 38px; height: 38px; font-size: 18px; }
+    
+    .secondary-nav { 
+        overflow-x: auto; 
+        top: 55px;
+        margin-top: 55px;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .secondary-menu { 
+        width: max-content; 
+        padding: 0 10px;
+        justify-content: flex-start;
+    }
+    
+    .menu-btn {
+        padding: 14px 24px;
+        font-size: 12px;
+    }
+    
+    .secondary-dropdown { 
+        position: fixed;
+        left: 0;
+        right: 0;
+        min-width: 100%;
+        max-width: 100%;
+        top: 110px;
+        border-radius: 0;
+    }
+    
+    .dropdown-container { padding: 30px 20px; }
+    
+    .dropdown-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 25px; 
+    }
+}
+
+@media (max-width: 768px) {
+    .secondary-nav { top: 50px; margin-top: 50px; }
+    
+    .secondary-dropdown { 
+        top: 100px;
+        padding: 25px 15px;
+    }
+    
+    .menu-btn { 
+        padding: 12px 20px; 
+        font-size: 11px; 
+    }
+    
+    .dropdown-grid { 
+        grid-template-columns: 1fr; 
+        gap: 20px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .header { padding: 5px 0; }
+    
+    .logo { font-size: 20px; gap: 10px; }
+    
+    .logo-icon { width: 35px; height: 35px; font-size: 16px; }
+    
+    .menu-btn {
+        padding: 10px 16px;
+        font-size: 10px;
+        letter-spacing: 0.5px;
+    }
+    
+    .secondary-dropdown {
+        padding: 20px 12px;
+    }
+}
+
+        /* HERO */
+        .hero { min-height:75vh; display: flex; align-items: center; position: relative; overflow: hidden; padding: 140px 0 80px; }
+        .hero .container { width: 100%; display: flex; justify-content: flex-start; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to right, rgba(79, 70, 229, 0.98) 0%, rgba(79, 70, 229, 0.95) 25%, rgba(124, 58, 237, 0.88) 45%, rgba(219, 39, 119, 0.75) 65%, rgba(236, 72, 153, 0.55) 80%, transparent 100% ), url('/images/student-with-books.jpg') center right/cover no-repeat; background-attachment: fixed; z-index: 0; }
+        .hero::after { content: ''; position: absolute; bottom: 20%; left:5%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent); border-radius: 50%; filter: blur(80px); animation: floatOrb 15s ease-in-out infinite; z-index: 1; }
+        @keyframes floatOrb { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(30px, -30px); } }
+        
+        .shapes { position: absolute; width: 100%; height: 100%; top: 0; left: 0; overflow: hidden; z-index: 1; }
+        .shape { position: absolute; border-radius: 50%; animation: floatShapes 20s ease-in-out infinite; }
+        .shape:nth-child(1) { width: 120px; height: 120px; top: 15%; left: 10%; background: rgba(255, 255, 255, 0.06); animation-delay: 0s; }
+        .shape:nth-child(2) { width: 180px; height: 180px; top: 50%; right: 15%; background: rgba(255, 255, 255, 0.04); animation-delay: 2s; }
+        .shape:nth-child(3) { width: 90px; height: 90px; bottom: 20%; left: 20%; background: rgba(255, 255, 255, 0.08); animation-delay: 4s; }
+        @keyframes floatShapes { 0%, 100% { transform: translateY(0) rotate(0deg) scale(1); } 33% { transform: translateY(-30px) rotate(120deg) scale(1.1); } 66% { transform: translateY(20px) rotate(240deg) scale(0.9); } }
+        
+        .hero-content { display: flex; flex-direction: column; align-items: flex-start; position: relative; z-index: 2; max-width: 650px; margin-left: 0 !important; padding-left: 0 !important; }
+        .hero-text { color: white; text-align: left; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(10px); padding: 10px 20px; border-radius: 50px; font-size: 13px; font-weight: 600; margin-bottom: 24px; border: 1px solid rgba(255, 255, 255, 0.3); }
+        .hero-badge i { color: var(--accent-orange); }
+        .hero-text h1 { color: white; font-size: 58px; font-weight: 900; line-height: 1.1; margin-bottom: 24px; letter-spacing: -1px; text-align: left; }
+        .gradient-text { background: linear-gradient(135deg, #ffffff 0%, #fbbf24 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .hero-text p { color: rgba(255, 255, 255, 0.9); font-size: 18px; line-height: 1.8; margin-bottom: 32px; max-width: 550px; text-align: left; }
+        .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 40px; justify-content: flex-start; }
+        
+        .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 32px; border-radius: 50px; font-weight: 700; font-size: 16px; transition: var(--transition); cursor: pointer; border: none; font-family: var(--font-heading); position: relative; overflow: hidden; }
+        .btn::before { content: ''; position: absolute; top: 50%; left: 50%; width: 0; height: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.2); transform: translate(-50%, -50%); transition: width 0.6s, height 0.6s; }
+        .btn:hover::before { width: 300px; height: 300px; }
+        .btn span { position: relative; z-index: 1; }
+        .btn i { position: relative; z-index: 1; transition: transform 0.3s ease; }
+        .btn:hover i { transform: translateX(5px); }
+        .btn-primary { background: white; color: var(--primary-purple); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25); }
+        .btn-secondary { background: rgba(255, 255, 255, 0.15); color: white; border: 2px solid rgba(255, 255, 255, 0.3); backdrop-filter: blur(10px); }
+        .btn-secondary:hover { background: rgba(255, 255, 255, 0.25); border-color: rgba(255, 255, 255, 0.5); transform: translateY(-3px); }
+        
+        .hero-stats { display: flex; gap: 40px; flex-wrap: wrap; justify-content: flex-start; }
+        .stat-item { text-align: left; }
+        .stat-number { font-size: 36px; font-weight: 900; color: white; font-family: var(--font-heading); display: flex; align-items: center; justify-content: flex-start; gap: 4px; }
+        .stat-label { font-size: 13px; color: rgba(255, 255, 255, 0.8); font-weight: 600; margin-top: 4px; text-align: left; }
+        
+        /* SERVICES */
+        .services { padding: 100px 0; background: var(--bg-white); position: relative; }
+        .section-header { text-align: center; margin-bottom: 70px; max-width: 800px; margin-left: auto; margin-right: auto; }
+        .section-badge { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(59, 130, 246, 0.1)); color: var(--primary-purple); padding: 8px 20px; border-radius: 50px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; border: 2px solid rgba(99, 102, 241, 0.2); }
+        .section-title { font-size: 48px; color: var(--text-dark); margin-bottom: 20px; line-height: 1.2; }
+        .section-description { color: var(--text-gray); font-size: 18px; line-height: 1.7; }
+        .services-scroll { overflow-x: auto; overflow-y: hidden; margin: 0 -24px; padding: 0 24px 30px; scrollbar-width: thin; scrollbar-color: var(--primary-purple) var(--bg-gray); }
+        .services-scroll::-webkit-scrollbar { height: 8px; }
+        .services-scroll::-webkit-scrollbar-track { background: var(--bg-gray); border-radius: 10px; }
+        .services-scroll::-webkit-scrollbar-thumb { background: var(--gradient-primary); border-radius: 10px; }
+        .services-grid { display: flex; gap: 30px; padding-bottom: 10px; }
+        .service-card { min-width: 380px; background: white; border: 2px solid var(--border-gray); border-radius: 24px; padding: 40px; transition: var(--transition); position: relative; overflow: hidden; cursor: pointer; }
+        .service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--gradient-primary); transform: scaleX(0); transform-origin: left; transition: transform 0.5s ease; }
+        .service-card:hover::before { transform: scaleX(1); }
+        .service-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-xl); border-color: var(--primary-purple); }
+        .service-icon-wrapper { width: 90px; height: 90px; border-radius: 20px; display: flex; align-items: center; justify-content: center; margin-bottom: 28px; position: relative; transition: var(--transition); }
+        .service-card:hover .service-icon-wrapper { transform: scale(1.1) rotate(5deg); }
+        .service-icon { font-size: 42px; color: white; z-index: 2; position: relative; }
+        .service-card:nth-child(1) .service-icon-wrapper { background: var(--gradient-warm); box-shadow: 0 10px 30px rgba(249, 115, 22, 0.3); }
+        .service-card:nth-child(2) .service-icon-wrapper { background: var(--gradient-primary); box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3); }
+        .service-card:nth-child(3) .service-icon-wrapper { background: var(--gradient-success); box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3); }
+        .service-card h3 { font-size: 26px; margin-bottom: 16px; color: var(--text-dark); }
+        .service-card p { color: var(--text-gray); font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+        .service-features { list-style: none; margin-bottom: 24px; }
+        .service-features li { display: flex; align-items: center; gap: 10px; padding: 8px 0; color: var(--text-gray); font-size: 15px; }
+        .service-features li i { color: var(--accent-green); font-size: 16px; }
+        .learn-more { display: inline-flex; align-items: center; gap: 8px; color: var(--primary-purple); font-weight: 700; font-size: 15px; transition: var(--transition-fast); }
+        .learn-more:hover { gap: 14px; }
+        .learn-more i { transition: var(--transition-fast); }
+        
+        /* DMIT */
+        .dmit-demo { padding: 100px 0; background: var(--gradient-dark); color: white; position: relative; overflow: hidden; }
+        .dmit-demo::before { content: ''; position: absolute; top: -50%; right: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%); border-radius: 50%; }
+        .dmit-content { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; position: relative; z-index: 2; }
+        .dmit-text h2 { font-size: 48px; color: white; margin-bottom: 24px; line-height: 1.2; }
+        .dmit-text p { font-size: 18px; color: rgba(255, 255, 255, 0.85); line-height: 1.8; margin-bottom: 32px; }
+        .dmit-features { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 32px; }
+        .dmit-feature { display: flex; align-items: center; gap: 12px; background: rgba(255, 255, 255, 0.1); padding: 16px; border-radius: 12px; backdrop-filter: blur(10px); }
+        .dmit-feature i { font-size: 24px; color: var(--accent-orange); }
+        .dmit-feature span { font-size: 15px; font-weight: 600; }
+        .dmit-interactive { background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(20px); border: 2px solid rgba(255, 255, 255, 0.15); border-radius: 24px; padding: 40px; text-align: center; }
+        .fingerprint-scanner { width: 220px; height: 220px; margin: 0 auto 30px; background: rgba(255, 255, 255, 0.05); border-radius: 50%; display: flex; align-items: center; justify-content: center; position: relative; cursor: pointer; transition: var(--transition); }
+        .fingerprint-scanner:hover { transform: scale(1.05); }
+        .fingerprint-scanner::before { content: ''; position: absolute; width: 100%; height: 100%; border: 3px solid var(--primary-purple); border-radius: 50%; animation: pulse-ring 2s ease-out infinite; }
+        @keyframes pulse-ring { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.3); opacity: 0; } }
+        .fingerprint-scanner i { font-size: 80px; color: var(--primary-purple); animation: pulse 2s ease-in-out infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+        .dmit-interactive h4 { font-size: 22px; color: white; margin-bottom: 12px; }
+        .dmit-interactive p { font-size: 15px; color: rgba(255, 255, 255, 0.7); margin-bottom: 24px; }
+        .demo-btn { background: var(--gradient-warm); color: white; padding: 14px 32px; border-radius: 50px; font-weight: 700; display: inline-flex; align-items: center; gap: 10px; transition: var(--transition); }
+        .demo-btn:hover { transform: translateY(-3px); box-shadow: 0 15px 35px rgba(249, 115, 22, 0.4); }
+        
+        /* WHY CHOOSE */
+        .why-choose { padding: 100px 0; background: var(--bg-light); }
+        .bento-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 60px; }
+        .bento-card { background: white; border-radius: 24px; padding: 40px; border: 2px solid var(--border-gray); transition: var(--transition); position: relative; overflow: hidden; }
+        .bento-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: var(--gradient-primary); opacity: 0; transition: opacity 0.3s ease; z-index: 0; }
+        .bento-card:hover::before { opacity: 0.05; }
+        .bento-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); border-color: var(--primary-purple); }
+        .bento-card.large { grid-column: span 2; }
+        .bento-card.tall { grid-row: span 2; }
+        .bento-content { position: relative; z-index: 1; }
+        .bento-icon { width: 70px; height: 70px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: white; margin-bottom: 24px; transition: var(--transition); }
+        .bento-card:hover .bento-icon { transform: scale(1.1) rotate(10deg); }
+        .bento-card:nth-child(1) .bento-icon { background: var(--gradient-warm); }
+        .bento-card:nth-child(2) .bento-icon { background: var(--gradient-primary); }
+        .bento-card:nth-child(3) .bento-icon { background: var(--gradient-success); }
+        .bento-card:nth-child(4) .bento-icon { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
+        .bento-card:nth-child(5) .bento-icon { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+        .bento-card h3 { font-size: 24px; margin-bottom: 16px; color: var(--text-dark); }
+        .bento-card p { color: var(--text-gray); font-size: 16px; line-height: 1.7; }
+        .bento-number { font-size: 64px; font-weight: 900; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 16px; font-family: var(--font-heading); }
+        
+        /* TESTIMONIALS */
+        .testimonials { padding: 100px 0; background: white; position: relative; }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+        .testimonial-card { background: white; border: 2px solid var(--border-gray); border-radius: 24px; padding: 40px; position: relative; transition: var(--transition); }
+        .testimonial-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); border-color: var(--primary-purple); }
+        .quote-icon { position: absolute; top: 30px; right: 30px; font-size: 50px; color: var(--bg-gray); opacity: 0.4; }
+        .testimonial-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+        .testimonial-avatar { width: 70px; height: 70px; border-radius: 50%; border: 3px solid var(--primary-purple); overflow: hidden; }
+        .testimonial-avatar img { width: 100%; height: 100%; object-fit: cover; }
+        .testimonial-info h4 { font-size: 18px; color: var(--text-dark); margin-bottom: 4px; }
+        .testimonial-info p { font-size: 14px; color: var(--text-gray); }
+        .stars { color: #fbbf24; font-size: 18px; margin-bottom: 16px; }
+        .testimonial-text { font-size: 16px; line-height: 1.8; color: var(--text-gray); font-style: italic; }
+        
+        /* QUIZ */
+        .quiz-section { padding: 100px 0; background: var(--gradient-primary); position: relative; overflow: hidden; }
+        .quiz-section::before { content: ''; position: absolute; top: -50%; left: -50%; width: 1000px; height: 1000px; background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%); }
+        .quiz-content { max-width: 800px; margin: 0 auto; position: relative; z-index: 2; }
+        .quiz-box { background: white; border-radius: 24px; padding: 50px; box-shadow: var(--shadow-xl); }
+        .quiz-header { text-align: center; margin-bottom: 40px; }
+        .quiz-progress { height: 8px; background: var(--bg-gray); border-radius: 10px; overflow: hidden; margin-bottom: 24px; }
+        .quiz-progress-bar { height: 100%; background: var(--gradient-primary); width: 33%; border-radius: 10px; transition: width 0.5s ease; }
+        .quiz-question { font-size: 24px; color: var(--text-dark); margin-bottom: 32px; font-weight: 700; }
+        .quiz-options { display: grid; gap: 16px; }
+        .quiz-option { background: var(--bg-light); border: 2px solid var(--border-gray); border-radius: 16px; padding: 20px 24px; cursor: pointer; transition: var(--transition); display: flex; align-items: center; gap: 16px; }
+        .quiz-option:hover { border-color: var(--primary-purple); background: white; transform: translateX(5px); }
+        .option-letter { width: 40px; height: 40px; border-radius: 50%; background: var(--gradient-primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+        .option-text { font-size: 16px; color: var(--text-dark); font-weight: 600; }
+        
+        /* CTA */
+        .cta-section { padding: 100px 0; background: var(--gradient-dark); color: white; text-align: center; position: relative; overflow: hidden; }
+        .cta-section::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 30% 50%, rgba(99, 102, 241, 0.2) 0%, transparent 50%), radial-gradient(circle at 70% 50%, rgba(139, 92, 246, 0.2) 0%, transparent 50%); }
+        .cta-content { position: relative; z-index: 2; max-width: 900px; margin: 0 auto; }
+        .cta-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(249, 115, 22, 0.2); padding: 10px 24px; border-radius: 50px; font-size: 14px; font-weight: 700; margin-bottom: 24px; border: 2px solid rgba(249, 115, 22, 0.3); }
+        .cta-badge i { color: var(--accent-orange); }
+        .cta-content h2 { font-size: 52px; color: white; margin-bottom: 24px; line-height: 1.2; }
+        .cta-content p { font-size: 20px; color: rgba(255, 255, 255, 0.85); margin-bottom: 40px; line-height: 1.7; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .cta-button { background: var(--gradient-warm); color: white; padding: 18px 40px; border-radius: 50px; font-weight: 700; font-size: 17px; display: inline-flex; align-items: center; gap: 12px; transition: var(--transition); box-shadow: 0 10px 30px rgba(249, 115, 22, 0.3); }
+        .cta-button:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(249, 115, 22, 0.4); }
+        .cta-button-secondary { background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px); border: 2px solid rgba(255, 255, 255, 0.3); }
+        .cta-button-secondary:hover { background: rgba(255, 255, 255, 0.25); }
+        .trust-badges { display: flex; justify-content: center; gap: 40px; margin-top: 50px; flex-wrap: wrap; }
+        .trust-badge { display: flex; align-items: center; gap: 12px; color: rgba(255, 255, 255, 0.9); }
+        .trust-badge i { font-size: 24px; color: var(--accent-green); }
+        .trust-badge span { font-size: 15px; font-weight: 600; }
+        
+        /* FOOTER */
+        .footer { background: #0f172a; color: #cbd5e1; padding: 80px 0 30px; position: relative; }
+        .footer::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.5), transparent); }
+        .footer-content { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 60px; margin-bottom: 60px; }
+        .footer-section h3 { color: white; font-size: 20px; margin-bottom: 24px; font-weight: 700; }
+        .footer-logo { display: flex; align-items: center; gap: 12px; font-size: 26px; font-weight: 800; color: white; margin-bottom: 20px; }
+        .footer-logo-icon { background: var(--gradient-primary); color: white; width: 50px; height: 50px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 22px; box-shadow: var(--shadow-glow); }
+        .footer-section p { font-size: 15px; line-height: 1.8; color: #94a3b8; margin-bottom: 24px; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 14px; }
+        .footer-links a { color: #cbd5e1; font-size: 15px; display: flex; align-items: center; gap: 10px; transition: var(--transition-fast); }
+        .footer-links a:hover { color: var(--primary-purple); padding-left: 8px; }
+        .footer-links i { font-size: 12px; color: var(--primary-purple); }
+        .contact-item { display: flex; align-items: start; gap: 14px; margin-bottom: 20px; }
+        .contact-item i { color: var(--primary-purple); font-size: 20px; margin-top: 4px; }
+        .contact-item a { color: #cbd5e1; transition: var(--transition-fast); }
+        .contact-item a:hover { color: var(--primary-purple); }
+        .social-links { display: flex; gap: 12px; margin-top: 24px; }
+        .social-links a { width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.08); display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; transition: var(--transition); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .social-links a:hover { background: var(--gradient-primary); transform: translateY(-5px); box-shadow: var(--shadow-glow); }
+        .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 30px; text-align: center; }
+        .footer-bottom p { font-size: 14px; color: #94a3b8; }
+        .footer-bottom a { color: var(--primary-purple); font-weight: 600; transition: var(--transition-fast); }
+        .footer-bottom a:hover { color: var(--secondary-purple); }
+        
+        /* FLOATING ACTION */
+        .floating-actions { position: fixed; bottom: 30px; right: 30px; z-index: 999; display: flex; flex-direction: column; gap: 12px; }
+        .fab { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; color: white; box-shadow: var(--shadow-lg); cursor: pointer; transition: var(--transition); position: relative; }
+        .fab::before { content: ''; position: absolute; width: 100%; height: 100%; border-radius: 50%; background: inherit; animation: pulse-fab 2s ease-out infinite; }
+        @keyframes pulse-fab { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.4); opacity: 0; } }
+        .fab-whatsapp { background: #25D366; }
+        .fab-whatsapp:hover { transform: scale(1.15); box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5); }
+        .fab-phone { background: var(--gradient-primary); }
+        .fab-phone:hover { transform: scale(1.15); box-shadow: var(--shadow-glow); }
+        .scroll-top { width: 50px; height: 50px; border-radius: 50%; background: var(--gradient-dark); color: white; display: flex; align-items: center; justify-content: center; font-size: 20px; opacity: 0; visibility: hidden; transition: var(--transition); }
+        .scroll-top.show { opacity: 1; visibility: visible; }
+        .scroll-top:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+        
+        /* PAGE LOADER */
+        .page-loader { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; z-index: 9999; transition: opacity 0.5s ease, visibility 0.5s ease; }
+        .page-loader.hidden { opacity: 0; visibility: hidden; }
+        .loader { width: 60px; height: 60px; border: 5px solid rgba(255, 255, 255, 0.3); border-top-color: white; border-radius: 50%; animation: spin 1s linear infinite; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* ========================================
+           RESPONSIVE DESIGN
+        ======================================== */
+        @media (max-width: 1200px) {
+            .dropdown-grid { grid-template-columns: repeat(3, 1fr); gap: 25px; }
+            .secondary-dropdown { min-width: 800px; }
+        }
+
+        @media (max-width: 992px) {
+            .header { padding: 10px 0; }
+            .secondary-nav { 
+                overflow-x: auto; 
+                top: 65px;
+                -webkit-overflow-scrolling: touch;
+            }
+            .secondary-menu { 
+                width: max-content; 
+                padding: 0 10px;
+            }
+            .secondary-dropdown { 
+                position: fixed; 
+                left: 0; 
+                right: 0; 
+                min-width: 100%; 
+                max-width: 100%; 
+                top: 130px; 
+            }
+            .dropdown-container { padding: 25px 20px; }
+            .dropdown-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 20px; 
+            }
+            
+            .hero-text h1 { font-size: 42px; }
+            .dmit-content { grid-template-columns: 1fr; text-align: center; }
+            .bento-grid { grid-template-columns: 1fr 1fr; }
+            .bento-card.large { grid-column: span 2; }
+        }
+
+        @media (max-width: 768px) {
+            .secondary-nav { top: 60px; }
+            .secondary-dropdown { top: 120px; }
+            .secondary-menu-item .menu-btn { 
+                padding: 14px 18px; 
+                font-size: 13px; 
+            }
+            .dropdown-grid { 
+                grid-template-columns: 1fr; 
+                gap: 20px; 
+            }
+            .dropdown-container { padding: 20px 16px; }
+            
+            .hero-text h1 { font-size: 36px; }
+            .hero-text p { font-size: 16px; }
+            .section-title { font-size: 36px; }
+            .services-grid { gap: 20px; }
+            .service-card { min-width: 320px; padding: 30px; }
+            .bento-grid { grid-template-columns: 1fr; }
+            .bento-card.large { grid-column: auto; }
+            .dmit-text h2 { font-size: 32px; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+            .footer-content { grid-template-columns: 1fr; gap: 40px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text h1 { font-size: 28px; }
+            .section-title { font-size: 28px; }
+            .service-card { min-width: 280px; }
+            .btn { padding: 14px 24px; font-size: 14px; }
+            .floating-actions { bottom: 20px; right: 20px; }
+            .fab { width: 50px; height: 50px; font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+     <input type="hidden" id="user_id" value="<?php echo $_SESSION['user_id'] ?? 'guest_' . time(); ?>">
+    <div class="page-loader"><div class="loader"></div></div>
+    
+    <div class="dropdown-overlay" id="dropdownOverlay"></div>
+    
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#home" class="logo">
+                    <div class="logo-icon"><img src="/logo/EduProbe.png" alt="EduProbe Logo" style="width: 100%; height: 100%; object-fit: contain; border-radius: 14px;"></div>
+                    <span>EduProbe</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    
+                    <li>
+                        <a href="terms.php" class="header-btn btn-terms">
+                            <i class="fas fa-file-contract"></i> Terms
+                        </a>
+                    </li>
+    
+                    <li>
+                        <a href="privacy-policy.php" class="header-btn btn-privacy">
+                            <i class="fas fa-shield-alt"></i> Privacy
+                        </a>
+                    </li>
+                    <li>
+                        <a href="ai-tools.php" class="header-btn btn-register">
+                            <i class="fas fa-sign-in-alt"></i> AI Tools
+                        </a>
+                    </li>
+    
+                    <li>
+                        <a href="signin.php" class="header-btn btn-register">
+                            <i class="fas fa-sign-in-alt"></i> Sign In
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="mobile-toggle"><span></span><span></span><span></span></div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="secondary-nav">
+        <div class="container">
+            <ul class="secondary-menu">
+                <li class="secondary-menu-item">
+                    <button class="menu-btn" type="button">
+                        NCERT <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="secondary-dropdown">
+                        <div class="dropdown-container">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-section">
+                                    <h5>📚 NCERT Resources</h5>
+                                    <ul class="dropdown-links">
+                                        <li><a href="https://ncert.nic.in/textbook.php">NCERT Books 2026-27</a></li>
+                                        <li><a href="coming-soon.php">NCERT Solutions</a></li>
+                                        <li><a href="ncert_notes.php">NCERT Study Materials</a></li>
+                                        <li><a href="coming-soon.php">NCERT Exemplar Books</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-section">
+                                    <h5>🎯 Additional Resources</h5>
+                                    <ul class="dropdown-links">
+                                        <li><a href="coming-soon.php">NCERT Exemplar Solutions</a></li>
+                                        <li><a href="coming-soon.php">States UT Books</a></li>
+                                        <li><a href="coming-soon.php">School Kits & Lab Manual</a></li>
+                                        <li><a href="coming-soon.php">Previous Years Papers</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                
+                <li class="secondary-menu-item">
+                    <button class="menu-btn" type="button">
+                        BOOKS & SOL <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="secondary-dropdown">
+                        <div class="dropdown-container">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-section">
+                                    <h5>📖 Reference Books</h5>
+                                    <ul class="dropdown-links">
+                                        <li><a href="coming-soon.php">RD Sharma</a></li>
+                                        <li><a href="coming-soon.php">RS Aggarwal</a></li>
+                                        <li><a href="coming-soon.php">HC Verma</a></li>
+                                        <li><a href="coming-soon.php">Lakhmir Singh</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-section">
+                                    <h5>✅ Solutions</h5>
+                                    <ul class="dropdown-links">
+                                        <li><a href="coming-soon.php">RD Sharma Solutions</a></li>
+                                        <li><a href="coming-soon.php">RS Aggarwal Solutions</a></li>
+                                        <li><a href="coming-soon.php">HC Verma Solutions</a></li>
+                                        <li><a href="coming-soon.php">Lakhmir Singh Solutions</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                
+                <li class="secondary-menu-item">
+                    <button class="menu-btn" type="button">
+                        CBSE <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="secondary-dropdown">
+                        <div class="dropdown-container">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-section">
+                                    <h5>📋 CBSE Resources</h5>
+                                    <ul class="dropdown-links">
+                                        <li><a href="coming-soon.php">CBSE Syllabus</a></li>
+                                        <li><a href="cbse_sample_papers.php">Sample Papers</a></li>
+                                        <li><a href="coming-soon.php">Previous Papers</a></li>
+                                        <li><a href="coming-soon.php">CBSE Notes</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-section">
+                                    <h5>🎓 Exam Preparation</h5>
+                                    <ul class="dropdown-links">
+                                        <li><a href="coming-soon.php">Board Exam Tips</a></li>
+                                        <li><a href="coming-soon.php">Marking Scheme</a></li>
+                                        <li><a href="coming-soon.php">Revision Notes</a></li>
+                                        <li><a href="coming-soon.php">Mock Tests</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                
+                <li class="secondary-menu-item">
+    <button class="menu-btn" type="button">
+        COMPETITIVE <i class="fas fa-chevron-down"></i>
+    </button>
+    <div class="secondary-dropdown">
+        <div class="dropdown-container">
+            <div class="dropdown-grid">
+                <div class="dropdown-section">
+                    <h5>🎯 Sainik School</h5>
+                    <ul class="dropdown-links">
+                        <li><a href="sainik_study_materials.php">Study Materials</a></li>
+                        <li><a href="coming-soon.php">Previous Papers</a></li>
+                        <li><a href="coming-soon.php">Mock Examinations</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown-section">
+                    <h5>📋 NTSE</h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                        <li><a href="coming-soon.php">Previous Papers</a></li>
+                        <li><a href="coming-soon.php">Mock Examinations</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown-section">
+                    <h5>🏆 Olympiads</h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                        <li><a href="coming-soon.php">Previous Papers</a></li>
+                        <li><a href="coming-soon.php">Mock Examinations</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown-section">
+                    <h5>📚 Resources</h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Exam Pattern</a></li>
+                        <li><a href="coming-soon.php">Preparation Tips</a></li>
+                        <li><a href="coming-soon.php">Mock Tests</a></li>
+                        <li><a href="coming-soon.php">Complete Syllabus</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</li>
+
+ <li class="secondary-menu-item">
+    <button class="menu-btn" type="button">
+        COURSES <i class="fas fa-chevron-down"></i>
+    </button>
+    <div class="secondary-dropdown">
+        <div class="dropdown-container">
+            <div class="dropdown-grid">
+                <div class="dropdown-section">
+                    <h5>📋 BCA</h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                        <li><a href="coming-soon.php">Previous Papers</a></li>
+                        <li><a href="coming-soon.php">Mock Examinations</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown-section">
+                    <h5>📋 BBA</h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                        <li><a href="coming-soon.php">Previous Papers</a></li>
+                        <li><a href="coming-soon.php">Mock Examinations</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown-section">
+                    <h5>📋 B.COM </h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                        <li><a href="coming-soon.php">Previous Papers</a></li>
+                        <li><a href="coming-soon.php">Mock Examinations</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</li>
+
+<li class="secondary-menu-item">
+    <button class="menu-btn" type="button">
+        SKILL <i class="fas fa-chevron-down"></i>
+    </button>
+    <div class="secondary-dropdown">
+        <div class="dropdown-container">
+            <div class="dropdown-grid">
+                <div class="dropdown-section">
+                    <h5>🔥 Digital Marketing </h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown-section">
+                    <h5>💻 Computer Basics + Advanced Skills</h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown-section">
+                    <h5>💻 Coding / Programming Course </h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                    </ul>
+                </div>
+                 <div class="dropdown-section">
+                    <h5>🎨 Graphic Designing Course </h5>
+                    <ul class="dropdown-links">
+                        <li><a href=" coming-soon.php">Study Materials</a></li>
+                    </ul>
+                </div>
+                 <div class="dropdown-section">
+                    <h5>🎥 Video Editing Course </h5>
+                    <ul class="dropdown-links">
+                        <li><a href=" coming-soon.php">Study Materials</a></li>
+                    </ul>
+                </div>
+                 <div class="dropdown-section">
+                    <h5>🤖 AI & Future Skills (New & Trending) </h5>
+                    <ul class="dropdown-links">
+                        <li><a href="coming-soon.php">Study Materials</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</li>
+                
+                <li class="secondary-menu-item">
+                    <a href="signin.php" class="menu-btn" style="border: none;">QUIZ</a>
+                </li>
+                
+                <li class="secondary-menu-item">
+                    <a href="blog.php" class="menu-btn" style="border: none;">BLOG</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+   <section id="home" class="hero">
+    <div class="shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-right">
+
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>🎓 India’s Smartest MCQ Exam Practice Platform</span>
+                </div>
+
+                <h1>
+                    Study Less, <span class="gradient-text">Practice More</span> & Win Exams
+                </h1>
+
+                <p>
+                    Smart MCQ-based online exams and easy-to-understand notes for
+                    <strong>Class 6 to 12</strong> students. Practice with CBSE pattern questions,
+                    boost confidence, and score better in school exams.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="signin.php" class="btn btn-primary">
+                        <span>Start MCQ Practice</span>
+                        <i class="fas fa-play-circle"></i>
+                    </a>
+
+                    <a href="notes.php" class="btn btn-secondary">
+                        <span>Explore Funny Notes</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">
+                            <span class="counter" data-target="1000">0</span><span>+</span>
+                        </div>
+                        <div class="stat-label">MCQs Practiced Daily</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-number">
+                            <span class="counter" data-target="95">0</span><span>%</span>
+                        </div>
+                        <div class="stat-label">Student Confidence Boost</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-number">
+                            <span class="counter" data-target="6">0</span><span>–12</span>
+                        </div>
+                        <div class="stat-label">Classes Covered</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge"><i class="fas fa-sparkles"></i><span>Our Services</span></div>
+                <h2 class="section-title">Comprehensive Solutions for Every Student</h2>
+                <p class="section-description">We combine cutting-edge technology with expert guidance to help students discover their true calling and achieve academic excellence.</p>
+            </div>
+            <div class="services-scroll">
+                <div class="services-grid">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-icon-wrapper"><i class="fas fa-user-graduate service-icon"></i></div>
+                        <h3>Career Counseling</h3>
+                        <p>Get expert guidance from certified counselors to make informed career decisions based on your unique strengths and interests.</p>
+                        <ul class="service-features"><li><i class="fas fa-check-circle"></i> One-on-one sessions</li><li><i class="fas fa-check-circle"></i> Aptitude assessment</li><li><i class="fas fa-check-circle"></i> Career roadmap planning</li></ul>
+                        <a href="#" class="learn-more"><span>Learn More</span><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-icon-wrapper"><i class="fas fa-brain service-icon"></i></div>
+                        <h3>DMIT Analysis</h3>
+                        <p>Discover inborn intelligence and learning styles through scientifically validated Dermatoglyphics Multiple Intelligence Test.</p>
+                        <ul class="service-features"><li><i class="fas fa-check-circle"></i> Scientific fingerprint analysis</li><li><i class="fas fa-check-circle"></i> Intelligence mapping</li><li><i class="fas fa-check-circle"></i> Detailed report & guidance</li></ul>
+                        <a href="#" class="learn-more"><span>Learn More</span><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-icon-wrapper"><i class="fas fa-clipboard-check service-icon"></i></div>
+                        <h3>Online Quizzes</h3>
+                        <p>Interactive assessments and practice tests to evaluate knowledge, track progress, and identify areas for improvement.</p>
+                        <ul class="service-features"><li><i class="fas fa-check-circle"></i> Subject-wise tests</li><li><i class="fas fa-check-circle"></i> Instant feedback</li><li><i class="fas fa-check-circle"></i> Performance analytics</li></ul>
+                        <a href="#" class="learn-more"><span>Learn More</span><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dmit-demo">
+        <div class="container">
+            <div class="dmit-content">
+                <div class="dmit-text" data-aos="fade-right">
+                    <h2>Experience the Power of <span style="color: var(--accent-orange);">DMIT Analysis</span></h2>
+                    <p>Our scientifically backed Dermatoglyphics Multiple Intelligence Test reveals your child's natural talents, learning patterns, and career inclinations through advanced fingerprint analysis.</p>
+                    <div class="dmit-features">
+                        <div class="dmit-feature"><i class="fas fa-microscope"></i><span>Scientific & Accurate</span></div>
+                        <div class="dmit-feature"><i class="fas fa-chart-line"></i><span>Detailed Reports</span></div>
+                        <div class="dmit-feature"><i class="fas fa-user-md"></i><span>Expert Consultation</span></div>
+                        <div class="dmit-feature"><i class="fas fa-shield-alt"></i><span>100% Safe & Secure</span></div>
+                    </div>
+                    <a href="#register" class="btn btn-primary" style="margin-top: 32px;"><span>Book DMIT Test</span><i class="fas fa-calendar-check"></i></a>
+                </div>
+                <div class="dmit-interactive" data-aos="fade-left">
+                    <div class="fingerprint-scanner" id="fingerprintScanner"><i class="fas fa-fingerprint"></i></div>
+                    <h4>Try Sample Scan</h4><p>Click the fingerprint to see how our advanced scanning technology works</p>
+                    <button class="demo-btn" onclick="startDemo()"><i class="fas fa-play"></i><span>Start Demo</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="why-choose">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge"><i class="fas fa-crown"></i><span>Why Choose Us</span></div>
+                <h2 class="section-title">What Makes EduProbe Different?</h2>
+                <p class="section-description">We combine innovation, expertise, and personalized attention to deliver exceptional results for every student.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-card" data-aos="fade-up" data-aos-delay="100"><div class="bento-content"><div class="bento-icon"><i class="fas fa-medal"></i></div><h3>Expert Team</h3><p>Certified career counselors and psychologists with 10+ years of experience in student mentorship and development.</p></div></div>
+                <div class="bento-card large" data-aos="fade-up" data-aos-delay="200"><div class="bento-content"><div class="bento-number">500+</div><h3>Success Stories</h3><p>Over 500 students have discovered their true potential and achieved their dream careers with our guidance. Join them today!</p></div></div>
+                <div class="bento-card tall" data-aos="fade-up" data-aos-delay="300"><div class="bento-content"><div class="bento-icon"><i class="fas fa-microscope"></i></div><h3>Scientific Approach</h3><p>Evidence-based assessments backed by neuroscience and psychology research for accurate results.</p></div></div>
+                <div class="bento-card" data-aos="fade-up" data-aos-delay="400"><div class="bento-content"><div class="bento-icon"><i class="fas fa-heart"></i></div><h3>Student-First</h3><p>Personalized attention and customized learning paths for each student's unique needs.</p></div></div>
+                <div class="bento-card" data-aos="fade-up" data-aos-delay="500"><div class="bento-content"><div class="bento-icon"><i class="fas fa-headset"></i></div><h3>24/7 Support</h3><p>Round-the-clock assistance through phone, WhatsApp, and email for all your queries.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge"><i class="fas fa-comment-dots"></i><span>Testimonials</span></div>
+                <h2 class="section-title">What Parents & Students Say</h2>
+                <p class="section-description">Real success stories from families who transformed their futures with EduProbe.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-quote-right quote-icon"></i>
+                    <div class="testimonial-header"><div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop" alt="Testimonial"></div><div class="testimonial-info"><h4>Mrs. Anjali Verma</h4><p>Parent - Class 10 Student</p></div></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"The DMIT analysis revealed talents in my son we never knew existed. The career counseling helped him choose the perfect stream. Highly recommended!"</p>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-quote-right quote-icon"></i>
+                    <div class="testimonial-header"><div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Testimonial"></div><div class="testimonial-info"><h4>Rahul Sharma</h4><p>Student - Class 12</p></div></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"EduProbe's online quizzes and study materials helped me improve my grades significantly. The personalized guidance was exactly what I needed!"</p>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-quote-right quote-icon"></i>
+                    <div class="testimonial-header"><div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop" alt="Testimonial"></div><div class="testimonial-info"><h4>Priya Singh</h4><p>Parent - Class 8 Student</p></div></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"Professional, caring, and incredibly knowledgeable. The team at EduProbe truly understands what students need to succeed in today's competitive world."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="quiz-section">
+        <div class="container">
+            <div class="quiz-content" data-aos="zoom-in">
+                <div class="quiz-box">
+                    <div class="quiz-header">
+                        <div class="section-badge"><i class="fas fa-brain"></i><span>Quick Assessment</span></div>
+                        <h2 style="font-size: 32px; margin: 20px 0 10px;">Find Your Learning Style</h2>
+                        <p style="color: var(--text-gray); margin-bottom: 30px;">Answer 3 quick questions to discover your unique learning approach</p>
+                        <div class="quiz-progress"><div class="quiz-progress-bar" id="quizProgress"></div></div>
+                        <p style="font-size: 14px; color: var(--text-gray); margin-top: 8px;">Question <span id="currentQuestion">1</span> of 3</p>
+                    </div>
+                    <div class="quiz-question" id="quizQuestion">What's your preferred way of learning new concepts?</div>
+                    <div class="quiz-options">
+                        <div class="quiz-option" onclick="nextQuestion()"><div class="option-letter">A</div><div class="option-text">Reading books and articles</div></div>
+                        <div class="quiz-option" onclick="nextQuestion()"><div class="option-letter">B</div><div class="option-text">Watching videos and demonstrations</div></div>
+                        <div class="quiz-option" onclick="nextQuestion()"><div class="option-letter">C</div><div class="option-text">Hands-on practice and experiments</div></div>
+                        <div class="quiz-option" onclick="nextQuestion()"><div class="option-letter">D</div><div class="option-text">Group discussions and collaboration</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <div class="cta-badge"><i class="fas fa-gift"></i><span>Limited Time Offer</span></div>
+                <h2>Ready to Unlock Your True Potential?</h2>
+                <p>Book your free consultation today and take the first step towards a successful future. Our experts are ready to guide you!</p>
+                <div class="cta-buttons">
+                    <a href="tel:<?php echo $phoneNumber1; ?>" class="cta-button"><i class="fas fa-phone-alt"></i><span>Call Now - Free Session</span></a>
+                    <a href="https://wa.me/<?php echo $whatsappNumber; ?>" class="cta-button cta-button-secondary" target="_blank"><i class="fa-brands fa-whatsapp"></i><span>Chat on WhatsApp</span></a>
+                </div>
+                <div class="trust-badges">
+                    <div class="trust-badge"><i class="fas fa-check-circle"></i><span>100% Confidential</span></div>
+                    <div class="trust-badge"><i class="fas fa-check-circle"></i><span>Expert Counselors</span></div>
+                    <div class="trust-badge"><i class="fas fa-check-circle"></i><span>Proven Results</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo"><div class="footer-logo-icon"><i class="fas fa-graduation-cap"></i></div><span>EduProbe</span></div>
+                    <p>Empowering students to discover their true potential through scientific assessments, expert counseling, and personalized learning paths.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/917668752915" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://in.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Career Counseling</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> DMIT Analysis</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Online Quizzes</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Study Materials</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Skill Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <div class="contact-item"><i class="fas fa-phone-alt"></i><div><a href="tel:<?php echo $phoneNumber1; ?>"><?php echo $phoneNumber1; ?></a><br><a href="tel:<?php echo $phoneNumber2; ?>"><?php echo $phoneNumber2; ?></a></div></div>
+                    <div class="contact-item"><i class="fas fa-envelope"></i><a href="mailto:<?php echo $emailAddress; ?>"><?php echo $emailAddress; ?></a></div>
+                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Haldwani, Uttarakhand<br>India</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; <?php echo date("Y"); ?> EduProbe. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Refund Policy</a></p></div>
+        </div>
+    </footer>
+
+    <div class="floating-actions">
+        <a href="https://wa.me/<?php echo $whatsappNumber; ?>?text=Hello%20EduProbe!%20I%20would%20like%20to%20know%20more%20about%20your%20services." class="fab fab-whatsapp" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:<?php echo $phoneNumber1; ?>" class="fab fab-phone" aria-label="Call Now"><i class="fas fa-phone-alt"></i></a>
+        <div class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Initialize AOS
+        AOS.init({ duration: 800, easing: 'ease-out', once: true, offset: 100 });
+        
+        // Hide page loader
+        setTimeout(() => { 
+            document.querySelector('.page-loader').classList.add('hidden'); 
+        }, 1000);
+        
+        // Start counters
+        startCounters();
+        
+        // Initialize secondary navigation
+        initSecondaryNav();
+        
+        // Initialize mobile menu
+        initMobileMenu();
+        
+        // Initialize scroll effects
+        initScrollEffects();
+    });
+
+    // ========================================
+    // SECONDARY NAVIGATION - SIMPLE & WORKING
+    // ========================================
+    function initSecondaryNav() {
+        const menuItems = document.querySelectorAll('.secondary-menu-item');
+        const overlay = document.getElementById('dropdownOverlay');
+        
+        menuItems.forEach(item => {
+            const btn = item.querySelector('.menu-btn');
+            const dropdown = item.querySelector('.secondary-dropdown');
+            
+            if (btn && dropdown) {
+                // Toggle on button click
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all dropdowns first
+                    closeAllDropdowns();
+                    
+                    // Open current if it wasn't active
+                    if (!isActive) {
+                        item.classList.add('active');
+                        overlay.classList.add('active');
+                    }
+                });
+                
+                // Make links clickable (prevent event bubbling issues)
+                const links = dropdown.querySelectorAll('a');
+                links.forEach(link => {
+                    link.addEventListener('click', function(e) {
+                        // Let the link work normally
+                        e.stopPropagation();
+                    });
+                });
+            }
+        });
+        
+        // Close dropdowns when clicking overlay
+        if (overlay) {
+            overlay.addEventListener('click', closeAllDropdowns);
+        }
+        
+        // Close on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeAllDropdowns();
+            }
+        });
+        
+        // Close when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.secondary-menu-item')) {
+                closeAllDropdowns();
+            }
+        });
+        
+        function closeAllDropdowns() {
+            menuItems.forEach(item => item.classList.remove('active'));
+            if (overlay) overlay.classList.remove('active');
+        }
+    }
+
+    // ========================================
+    // MOBILE MENU
+    // ========================================
+    function initMobileMenu() {
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        if (mobileToggle && navMenu) {
+            mobileToggle.addEventListener('click', () => {
+                mobileToggle.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+            
+            // Close menu when clicking nav links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        }
+    }
+
+    // ========================================
+    // SCROLL EFFECTS
+    // ========================================
+    function initScrollEffects() {
+        const header = document.querySelector('.header');
+        const scrollTop = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            // Header background on scroll
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+                if (scrollTop) scrollTop.classList.add('show');
+            } else {
+                header.classList.remove('scrolled');
+                if (scrollTop) scrollTop.classList.remove('show');
+            }
+        });
+        
+        // Scroll to top button
+        if (scrollTop) {
+            scrollTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+    }
+
+    // ========================================
+    // COUNTER ANIMATION
+    // ========================================
+    function startCounters() {
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+        
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const increment = target / speed;
+            
+            const updateCount = () => {
+                const count = +counter.innerText;
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(updateCount, 10);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            
+            updateCount();
+        });
+    }
+
+    // ========================================
+    // DMIT DEMO
+    // ========================================
+    function startDemo() {
+        const scanner = document.getElementById('fingerprintScanner');
+        if (scanner) {
+            scanner.style.animation = 'none';
+            setTimeout(() => {
+                scanner.style.animation = 'pulse 0.5s ease-in-out 3';
+                setTimeout(() => {
+                    alert('Demo Complete! 🎉\n\nYour fingerprint analysis would reveal:\n\n✓ Multiple Intelligence Types\n✓ Learning Style Preferences\n✓ Career Aptitudes\n✓ Personality Traits\n\nBook a real DMIT test to discover your complete potential!');
+                }, 1500);
+            }, 100);
+        }
+    }
+
+    // ========================================
+    // QUIZ FUNCTIONALITY
+    // ========================================
+    let currentQuizQuestion = 1;
+    const quizQuestions = [
+        "What's your preferred way of learning new concepts?",
+        "How do you best remember important information?",
+        "Which activity energizes you the most?"
+    ];
+
+    function nextQuestion() {
+        if (currentQuizQuestion < 3) {
+            currentQuizQuestion++;
+            document.getElementById('currentQuestion').textContent = currentQuizQuestion;
+            document.getElementById('quizQuestion').textContent = quizQuestions[currentQuizQuestion - 1];
+            document.getElementById('quizProgress').style.width = (currentQuizQuestion / 3 * 100) + '%';
+        } else {
+            showQuizResult();
+        }
+    }
+
+    function showQuizResult() {
+        alert('Quiz Complete! 🎓\n\nYour Learning Style: Visual Learner\n\nYou learn best through:\n✓ Diagrams and charts\n✓ Videos and demonstrations\n✓ Color-coded notes\n\nWant a detailed analysis? Book a full DMIT assessment!');
+        
+        // Reset quiz
+        currentQuizQuestion = 1;
+        document.getElementById('currentQuestion').textContent = '1';
+        document.getElementById('quizQuestion').textContent = quizQuestions[0];
+        document.getElementById('quizProgress').style.width = '33%';
+    }
+    </script>
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "f8822589-a79d-4fb4-be40-43dedcf4f823",
+      safari_web_id: "web.onesignal.auto.3d5e9a66-9429-4fce-a7e3-61aa58d6c253",
+      
+      // ❌ Default bell button DISABLE karo
+      notifyButton: {
+        enable: false,  // ← FALSE kar do
+      },
+      
+      // ✅ Auto prompt enable karo (2 seconds baad)
+      promptOptions: {
+        slidedown: {
+          enabled: true,
+          autoPrompt: true,
+          timeDelay: 2  // 2 seconds delay
+        }
+      }
+    });
+    
+    // User subscribe hone ke baad
+    OneSignal.User.PushSubscription.addEventListener('change', function(event) {
+      if (event.current.optedIn) {
+        console.log('✅ User subscribed to notifications!');
+        
+        // User ID set karo (optional - for targeting specific users)
+        const userId = document.getElementById('user_id')?.value;
+        if (userId) {
+          OneSignal.login(userId);
+        }
+      }
+    });
+  });
+  </script>
+</body>
+</html>
